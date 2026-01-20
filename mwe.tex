@@ -1,0 +1,39 @@
+\documentclass{article}
+\usepackage{amsmath}
+\usepackage{lipsum}
+\usepackage{geometry}
+% \def\m#1{\sbox0{$#1$}\raisebox{0pt}[\dimexpr \ht0+.25\baselineskip][\dimexpr \dp0+.25\baselineskip]{\usebox{0}}}
+\DeclareRobustCommand{\m}[2][0pt]{\sbox0{$#2$}\raisebox{#1}[\dimexpr \ht0+.25\baselineskip+#1][\dimexpr \dp0+.25\baselineskip-#1]{\usebox{0}}}%
+\begin{document}
+
+\lipsum[2][1-3]
+$\dfrac{1}{2}$
+\lipsum[2][1-3]
+$\frac{1}{1+\frac{1}{1+\frac{1}{1+\cdots}}}$
+\lipsum[2][1-3]
+$\sum\limits_{n=1}^{\infty}\frac{\prod\limits_{k=1}^{n}\tfrac{k}{n^2}}{\prod\limits_{k=1}^{n}\tfrac{1}{n^2}}$
+\lipsum[2][1-3]
+$\dfrac{\binom{n}{k}}{\binom{n-1}{k-1}}$
+\lipsum[2][1-3]
+$\dfrac{\binom{n}{k}}{\dfrac{x^{2^2}}{\sqrt{1+x^2}}}$
+\lipsum[2][1-3]
+$\left( \bigcup\limits_{i=1}^{n} A_i \right) \cap \dfrac{X \cup Y}{Z \cap \Omega}$
+\lipsum[2][1-3]
+
+\bigskip
+
+\lipsum[2][1-3]
+\m{\dfrac{1}{2}}
+\lipsum[2][1-3]
+\m{\frac{1}{1+\frac{1}{1+\frac{1}{1+\cdots}}}}
+\lipsum[2][1-3]
+\m{\sum\limits_{n=1}^{\infty}\frac{\prod\limits_{k=1}^{n}\tfrac{k}{n^2}}{\prod\limits_{k=1}^{n}\tfrac{1}{n^2}}}
+\lipsum[2][1-3]
+\m{\dfrac{\binom{n}{k}}{\binom{n-1}{k-1}}}
+\lipsum[2][1-3]
+\m[6pt]{\dfrac{\binom{n}{k}}{\dfrac{x^{2^2}}{\sqrt{1+x^2}}}}
+\lipsum[2][1-3]
+\m{\left( \bigcup\limits_{i=1}^{n} A_i \right) \cap \dfrac{X \cup Y}{Z \cap \Omega}}
+\lipsum[2][1-3]
+
+\end{document}

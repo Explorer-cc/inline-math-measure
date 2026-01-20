@@ -1,0 +1,29 @@
+\documentclass[border=1cm]{standalone}
+
+\usepackage[tt=false]{libertine}
+\usepackage{amsmath}
+\usepackage{lipsum}
+\usepackage{tabularray}
+% \def\m#1{\sbox0{$#2$}\raisebox{0pt}[\dimexpr \ht0+.25\baselineskip][\dimexpr \dp0+.25\baselineskip]{\usebox{0}}}
+\DeclareRobustCommand{\m}[2][0pt]{\sbox0{$#2$}\raisebox{#1}[\dimexpr \ht0+.25\baselineskip+#1][\dimexpr \dp0+.25\baselineskip-#1]{\usebox{0}}}%
+\newcommand\mytext{\lipsum[2][1-3]}
+\newcommand\columnA[1]{\mytext~${#1}$~\mytext}
+\newcommand\columnB[1]{\mytext~\m{#1}~\mytext}
+\newcommand\columnC[1]{\mytext~\m[6pt]{#1}~\mytext}
+\begin{document}
+\begin{tblr}{
+  colspec = {*{3}{X[l,m,8cm]}},
+  row{1} = {font=\Large\bfseries,halign=c},
+  cell{2-Z}{1} = {cmd=\columnA},
+  cell{2-Z}{2} = {cmd=\columnB},
+  cell{2-Z}{3} = {cmd=\columnC},
+  hlines={1.5pt}, vlines={1.5pt},
+}
+Before(\texttt{\$...\$}) & After(\texttt{\char92 m\{...\}}) & After(\texttt{\char92 m[6pt]\{...\}}) \\
+\dfrac{1}{2} &  \dfrac{1}{2} & \dfrac{1}{2}\\
+\sum\limits_{n=1}^{\infty}\frac{\prod\limits_{k=1}^{n}\tfrac{k}{n^2}}{\prod\limits_{k=1}^{n}\tfrac{1}{n^2}} & \sum\limits_{n=1}^{\infty}\frac{\prod\limits_{k=1}^{n}\tfrac{k}{n^2}}{\prod\limits_{k=1}^{n}\tfrac{1}{n^2}} & \sum\limits_{n=1}^{\infty}\frac{\prod\limits_{k=1}^{n}\tfrac{k}{n^2}}{\prod\limits_{k=1}^{n}\tfrac{1}{n^2}} \\
+\dfrac{\binom{n}{k}}{\binom{n-1}{k-1}} & \dfrac{\binom{n}{k}}{\binom{n-1}{k-1}} & \dfrac{\binom{n}{k}}{\binom{n-1}{k-1}}\\
+\dfrac{\binom{n}{k}}{\dfrac{x^{2^2}}{\sqrt{1+x^2}}} & \dfrac{\binom{n}{k}}{\dfrac{x^{2^2}}{\sqrt{1+x^2}}} & \dfrac{\binom{n}{k}}{\dfrac{x^{2^2}}{\sqrt{1+x^2}}}\\
+\left( \bigcup\limits_{i=1}^{n} A_i \right) \cap \dfrac{X \cup Y}{Z \cap \Omega} & \left( \bigcup\limits_{i=1}^{n} A_i \right) \cap \dfrac{X \cup Y}{Z \cap \Omega} & \left( \bigcup\limits_{i=1}^{n} A_i \right) \cap \dfrac{X \cup Y}{Z \cap \Omega} \\
+\end{tblr}
+\end{document}

@@ -1,0 +1,36 @@
+# Fdb version 4
+["xdvipdfmx"] 1768916163.28587 "mwe.xdv" "mwe.pdf" "mwe" 1768916163.84334 0
+  "mwe.xdv" 1768916163 26376 a113072c3529a84bff298f7f503cf812 "xelatex"
+  (generated)
+  "mwe.pdf"
+  (rewritten before read)
+["xelatex"] 1768916162.69947 "e:/Desktop/inline-math-measure/mwe.tex" "mwe.xdv" "mwe" 1768916163.84236 0
+  "c:/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1750778936 3524 cb3e574dea2d1052e39280babc910dc8 ""
+  "c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1742912840 1004 54797486969f23fa377b128694d548df ""
+  "c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty" 1742913873 7984 7dbb9280f03c0a315425f1b4f35d43ee ""
+  "c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty" 1742913873 1057 525c2192b5febbd8c1f662c9468335bb ""
+  "c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty" 1763023517 2222 27db7d52163edae53881b71ff62e754e ""
+  "c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty" 1763023517 4173 1b3e76addfb8afcb47db4811d66e1dc6 ""
+  "c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty" 1763023517 88471 b1bb09142edddebd46ba986341b867bd ""
+  "c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty" 1763023517 4474 c510a88aa5f51b8c773b50a7ee92befd ""
+  "c:/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty" 1763023517 2444 9983e1d0683f102e3b190c64a49313aa ""
+  "c:/texlive/2025/texmf-dist/tex/latex/base/article.cls" 1764509047 20144 b966087dda3b194755eb460d32e2ef75 ""
+  "c:/texlive/2025/texmf-dist/tex/latex/base/size10.clo" 1764509048 8448 686612a86f0e04f41ea577f5ec7e83d8 ""
+  "c:/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty" 1742913670 41601 9cf6c5257b1bc7af01a58859749dd37a ""
+  "c:/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty" 1750778977 2671 d9941f4bf4750e9b0603c9a2ec54693b ""
+  "c:/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-xetex.def" 1764509032 32682 e8e9b6eadc6ea167c7d41a9120ebbad7 ""
+  "c:/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty" 1768396388 6558 00cf635da602df7d198b5ea3c8962a47 ""
+  "c:/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty" 1761319316 4674 ff006c14a0adf55e7318570f962bcbbb ""
+  "c:/texlive/2025/texmf-dist/tex/latex/lipsum/lipsum.ltd.tex" 1764509106 95525 6fd0552101a6b1f9b7a84b402ec435ba ""
+  "c:/texlive/2025/texmf-dist/tex/latex/lipsum/lipsum.sty" 1764509106 14690 c2c754218a7108db7823a4839c1bc3cd ""
+  "c:/texlive/2025/texmf-dist/web2c/texmf.cnf" 1764559340 42294 8ac0e577e5fc914b7ae0402d8fd922d0 ""
+  "c:/texlive/2025/texmf-var/web2c/xetex/xelatex.fmt" 1768396694 5946080 4ea0a607c35c8f0945fbe895c21eae7b ""
+  "c:/texlive/2025/texmf.cnf" 1751875946 715 d89eb036099329beed51db847008ff90 ""
+  "e:/Desktop/inline-math-measure/mwe.tex" 1768916162 1365 64fdb6939179404f1f201c99b4ce3b82 ""
+  "mwe.aux" 1768916163 32 3985256e7290058c681f74d7a3565a19 "xelatex"
+  "mwe.tex" 1768916162 1365 64fdb6939179404f1f201c99b4ce3b82 ""
+  (generated)
+  "mwe.aux"
+  "mwe.log"
+  "mwe.xdv"
+  (rewritten before read)
